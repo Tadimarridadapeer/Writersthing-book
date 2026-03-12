@@ -1,0 +1,382 @@
+/* ================================================
+   Prompt Master Game — Playground Styles
+   ================================================ */
+
+.playground-container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 1.5rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* ---- Header / Stats Bar ---- */
+.pm-header {
+    background: white;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.pm-title {
+    font-size: 2rem;
+    font-weight: 900;
+    background: linear-gradient(135deg, #4f46e5, #8b5cf6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 0.25rem 0;
+}
+
+.pm-subtitle {
+    color: #64748b;
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.pm-stats {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1.25rem;
+}
+
+.pm-stat {
+    text-align: center;
+    min-width: 60px;
+}
+
+.pm-stat-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    justify-content: center;
+    margin-bottom: 0.2rem;
+}
+
+.pm-stat-label svg {
+    width: 14px;
+    height: 14px;
+}
+
+.pm-stat-value {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: #3730a3;
+    line-height: 1;
+}
+
+.pm-stat-value.on-fire {
+    color: #ea580c;
+}
+
+.pm-stat-divider {
+    width: 1px;
+    height: 40px;
+    background: #e2e8f0;
+}
+
+/* ---- Game Card ---- */
+.pm-card {
+    background: white;
+    border-radius: 1.25rem;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ---- Scenario Banner ---- */
+.pm-scenario-banner {
+    background: linear-gradient(135deg, #4f46e5 0%, #6d28d9 100%);
+    color: white;
+    padding: 2.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.pm-scenario-bg-icon {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    opacity: 0.08;
+}
+
+.pm-scenario-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 0.3rem 0.85rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 1rem;
+}
+
+.pm-scenario-text {
+    font-size: 1.6rem;
+    font-weight: 800;
+    line-height: 1.35;
+    margin: 0;
+    max-width: 680px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* ---- Options Area ---- */
+.pm-options-area {
+    padding: 2rem;
+    background: #f8fafc;
+}
+
+.pm-options-question {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #475569;
+    margin: 0 0 1.25rem 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.pm-options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+/* ---- Option Button ---- */
+.pm-option {
+    width: 100%;
+    text-align: left;
+    padding: 1.1rem 1.25rem;
+    border-radius: 0.875rem;
+    border: 2px solid #e2e8f0;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.pm-option:not(:disabled):hover {
+    border-color: #818cf8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.12);
+}
+
+.pm-option.correct {
+    background: #f0fdf4;
+    border-color: #22c55e;
+}
+
+.pm-option.wrong-selected {
+    background: #fef2f2;
+    border-color: #ef4444;
+}
+
+.pm-option.faded {
+    opacity: 0.45;
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.pm-option-badge {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+    background: #f1f5f9;
+    color: #64748b;
+    transition: all 0.2s ease;
+}
+
+.pm-option.correct .pm-option-badge {
+    background: #22c55e;
+    color: white;
+}
+
+.pm-option.wrong-selected .pm-option-badge {
+    background: #ef4444;
+    color: white;
+}
+
+.pm-option-text {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #334155;
+    line-height: 1.55;
+    padding-top: 0.1rem;
+}
+
+.pm-option.correct .pm-option-text {
+    color: #166534;
+}
+
+.pm-option.wrong-selected .pm-option-text {
+    color: #991b1b;
+}
+
+.pm-option.faded .pm-option-text {
+    color: #94a3b8;
+}
+
+/* ---- Feedback Panel ---- */
+.pm-feedback {
+    padding: 2rem;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    animation: slideUp 0.35s ease-out;
+}
+
+.pm-feedback.correct-bg {
+    background: #f0fdf4;
+}
+
+.pm-feedback.wrong-bg {
+    background: #fef2f2;
+}
+
+.pm-feedback-icon {
+    flex-shrink: 0;
+}
+
+.pm-feedback-icon svg {
+    width: 36px;
+    height: 36px;
+}
+
+.pm-feedback-label {
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin: 0 0 0.5rem 0;
+}
+
+.pm-feedback.correct-bg .pm-feedback-label {
+    color: #14532d;
+}
+
+.pm-feedback.wrong-bg .pm-feedback-label {
+    color: #7f1d1d;
+}
+
+.pm-feedback-text {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 0 0 1.25rem 0;
+}
+
+.pm-feedback.correct-bg .pm-feedback-text {
+    color: #166534;
+}
+
+.pm-feedback.wrong-bg .pm-feedback-text {
+    color: #991b1b;
+}
+
+.pm-next-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.625rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: inherit;
+}
+
+.pm-next-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pm-next-btn.next-green {
+    background: #16a34a;
+}
+
+.pm-next-btn.next-dark {
+    background: #1e293b;
+}
+
+/* ---- Animations ---- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 640px) {
+    .pm-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pm-scenario-banner {
+        padding: 1.5rem;
+    }
+
+    .pm-scenario-text {
+        font-size: 1.2rem;
+    }
+
+    .pm-options-area {
+        padding: 1.25rem;
+    }
+
+    .pm-feedback {
+        padding: 1.25rem;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}

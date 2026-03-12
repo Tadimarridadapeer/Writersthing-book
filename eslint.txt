@@ -1,0 +1,36 @@
+[0m[0m
+[0m[4mC:\Users\tadim\Downloads\Antigravity\Writersthing\src\pages\LearnPrompting.jsx[24m[0m
+[0m  [2m12:9[22m  [31merror[39m  Error: Cannot access variable before it is declared[0m
+[0m[0m
+[0m`loadNewExample` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.[0m
+[0m[0m
+[0m  10 |[0m
+[0m  11 |     useEffect(() => {[0m
+[0m> 12 |         loadNewExample();[0m
+[0m     |         ^^^^^^^^^^^^^^ `loadNewExample` accessed before it is declared[0m
+[0m  13 |     }, []);[0m
+[0m  14 |[0m
+[0m  15 |     const loadNewExample = () => {[0m
+[0m[0m
+[0m  13 |     }, []);[0m
+[0m  14 |[0m
+[0m> 15 |     const loadNewExample = () => {[0m
+[0m     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 16 |         setIsAnimating(true);[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 17 |         setTimeout(() => {[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 18 |             setCurrentExample(getRandomExamples(1)[0]);[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 19 |             setIsAnimating(false);[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 20 |         }, 300); // Small delay for animation[0m
+[0m     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[0m> 21 |     };[0m
+[0m     | ^^^^^^^ `loadNewExample` is declared here[0m
+[0m  22 |[0m
+[0m  23 |     return ([0m
+[0m  24 |         <div className="page-container">  [2mreact-hooks/immutability[22m[0m
+[0m[0m
+[0m[31m[1m✖ 1 problem (1 error, 0 warnings)[22m[39m[0m
+[0m[31m[1m[22m[39m[0m

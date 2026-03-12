@@ -1,0 +1,140 @@
+/* Additions to global.css or new page-specific CSS */
+.page-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.content-grid.two-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.inline-icon {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+    color: var(--primary-color);
+}
+
+.mt-2 {
+    margin-top: 2rem;
+}
+
+/* Formula Steps */
+.formula-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.formula-step {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    background: var(--background-color);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.step-badge {
+    background: var(--primary-color);
+    color: white;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.formula-step h4 {
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.formula-step p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Examples Boxes */
+.examples-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.example-box {
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.example-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.bad-example {
+    background-color: #fef2f2;
+    border-color: #fecaca;
+}
+
+.good-example {
+    background-color: #f0fdf4;
+    border-color: #bbf7d0;
+}
+
+.error-icon {
+    color: var(--error-color);
+}
+
+.success-icon {
+    color: var(--success-color);
+}
+
+.example-text {
+    font-size: 1.1rem;
+    font-style: italic;
+    font-weight: 500;
+    margin-bottom: 0.8rem;
+    color: var(--text-primary);
+}
+
+.example-reason {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Forms / Practice Area */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.student-input {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+    transition: border-color 0.2s;
+}
+
+.student-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
