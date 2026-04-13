@@ -26,7 +26,6 @@ const AppLayout = ({ children }) => {
 
       <footer className="footer">
         <div className="footer-content">
-          <img src="/logo.png" alt="WritersThing Logo" className="footer-logo" />
           <p>&copy; {new Date().getFullYear()} WritersThing - Learn AI Prompting Responsibly</p>
         </div>
       </footer>

@@ -16,15 +16,15 @@ const Home = () => {
     return (
         <div className="home-container">
             {/* Hero Section */}
-            <section className="hero">
+            <section className="hero fade-in-up">
                 <div className="hero-content">
                     <h1 className="hero-title">Learn AI the <span className="text-gradient">Smart Way</span></h1>
                     <h2 className="hero-subtitle">Practice AI Prompting with WritersThing</h2>
                     <p className="hero-desc">
                         Scan the QR codes in the PROMPT SMART book and start learning how to use AI for your studies.
                     </p>
-                    <div className="hero-buttons">
-                        <Link to="/learn-prompting" className="btn-primary">
+                    <div className="hero-buttons-centered">
+                        <Link to="/learn-prompting" className="btn-primary btn-glow">
                             Start Learning <ArrowRight size={18} />
                         </Link>
                         <Link to="/playground" className="btn-secondary">
@@ -82,12 +82,16 @@ const Home = () => {
             </section>
 
             {/* Showcase */}
-            <section className="showcase-section card">
+            <section className="showcase-section card fade-in">
                 <h3 className="section-title">Student Project Showcase</h3>
                 <p className="textAlign-center">Try this fully interactive AI-powered learning tool built right into the platform!</p>
-                <div className="showcase-grid" style={{ justifyContent: 'center' }}>
-                    <Link to="/quiz-generator" className="project-item" style={{ textDecoration: 'none', cursor: 'pointer', background: 'linear-gradient(135deg, #4f46e5, #7c3aed)', color: 'white', fontWeight: '700', borderColor: 'transparent' }}>
-                        🧠 Quiz Generator AI
+                <div className="showcase-flex">
+                    <Link to="/quiz-generator" className="project-card-premium">
+                        <div className="project-badge">Featured Project</div>
+                        <span className="project-icon">🧠</span>
+                        <h4>Quiz Generator AI</h4>
+                        <p>Generate instant quizzes on any topic using AI logic.</p>
+                        <ArrowRight size={16} />
                     </Link>
                 </div>
             </section>
